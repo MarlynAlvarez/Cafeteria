@@ -3,7 +3,7 @@ package espoch.edu.ec.cafeteria.Clases;
 import espoch.edu.ec.cafeteria.enumeracion.Tallas;
 
 
-class Promocion {
+public class Promocion {
     //Atributos
     public int idPromocion;
     public String descripcion;
